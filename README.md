@@ -13,9 +13,9 @@ TTS는 ms Edge 자연음성과 Live2D 샘플 캐릭터가 opencode로 부터 응
 
 읽어주는 정도입니다.
 
-Liev2D 와 TTS는 인터넷이 연결되어 있어야 작동된다고 muse.ai 가 알려줬어요.
+Live2D 와 TTS는 인터넷이 연결되어 있어야 작동된다고 muse.ai 가 알려줬어요.
 
-Liev2D 샘플은 상업용으로는 사용할수 없는걸로 muse.ai 가 알려줬어요.
+Live2D 샘플은 상업용으로는 사용할수 없는걸로 muse.ai 가 알려줬어요.
 
 
 3. 최초 Lumi ai 비서 설치법
@@ -34,8 +34,11 @@ Liev2D 샘플은 상업용으로는 사용할수 없는걸로 muse.ai 가 알려
 (5) 압축을 푼 폴더에서 PowerShell 창에서 .\start-lumi.bat을 실행하면 브라우저에 http://127.0.0.1:8765 대시보드가 열립니다.
 
 (6) 만일 웹페이지에서 질문을 했는데 opencode에서 답변을 안해주면 새 파워셀 창을 띄워서 아래 명령어들을 실행해줍니다.
+
 opencode plugin list
+
 opencode service restart
+
 opencode plugin list
 
 
