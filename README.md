@@ -14,3 +14,6 @@ Liev2D 와 TTS는 인터넷이 연결되어 있어야 작동된다고 muse.ai �
 
 Liev2D 샘플은 상업용으로는 사용할수 없는걸로 muse.ai 가 알려줬어요.
 
+[ 스크린 캡쳐]
+
+<img src = 'https://github.com/sigmak/museLumi/blob/main/images/GIF%202026-12-15%2001-40-46.gif' />
