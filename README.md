@@ -47,8 +47,17 @@ opencode plugin list
 
 4. 필요할때마다 사용하려면
  3-(5) 를 실행하고 opencode 응답이 없으면 3-(6) 까지 실행하면 됩니다.
+
+5. 화면 녹화 기능 추가
+
+   이 기능을 사용하려면 pc에 ffmpeg 라이브러리가 설치되어 있거나 설치해야 가능합니다.
    
 
-[ 스크린 캡쳐]
+[ 이미지 클릭하면 youtube 동영상으로 이동 ]
+
+[![Video Label](http://img.youtube.com/vi/4wMHURpzKG4/0.jpg)](https://youtu.be/4wMHURpzKG4)
+
+
+[ 구버전 스크린 캡쳐 ]
 
 <img src = 'https://github.com/sigmak/museLumi/blob/main/images/GIF%202026-12-15%2001-40-46.gif' />
